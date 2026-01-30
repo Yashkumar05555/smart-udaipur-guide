@@ -1,0 +1,7 @@
+{
+  "name": "Smart Udaipur Guide",
+  "description": "A smart-city tourist companion for Udaipur, providing live crowd intelligence, safe route suggestions, and emergency SOS services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
